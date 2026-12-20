@@ -6,6 +6,10 @@
 
 A simple web app to spawn Ethereum Wallets.
 
+## Learn from this project
+
+Teaches how an Ethereum wallet is born: CSPRNG entropy, BIP-39 mnemonics, BIP-32/44 derivation, secp256k1, Keccak-256 addresses and EIP-55 checksums. 13 flashcards in [docs/LEARNING.md](docs/LEARNING.md).
+
 ## Features
 
 - Spawn an unlimited amount of Ethereum Wallets. Download to CSV. No data persistency.
